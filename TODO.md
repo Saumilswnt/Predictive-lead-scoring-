@@ -1,0 +1,2 @@
+- [x] Modify dashboard.py to move uploaded leads display from expander to main subheader section with KPIs and export
+- [x] Test the upload feature by running the dashboard and uploading a CSV
